@@ -1,5 +1,11 @@
 # @macrodata/opencode
 
+## 0.3.1
+
+### Patch Changes
+
+- [#32](https://github.com/ascorbic/macrodata/pull/32) [`ee80b99`](https://github.com/ascorbic/macrodata/commit/ee80b99413099f94c5f9b0b14c4f6dcc3a14aadd) Thanks [@ascorbic](https://github.com/ascorbic)! - Genericize personal references in shipped content. The onboarding example dialogue and the conversation-path decoder comment used the maintainer's name and username; they now use a placeholder name and a neutral example path. Author/repository metadata is unchanged.
+
 ## 0.3.0
 
 ### Minor Changes
